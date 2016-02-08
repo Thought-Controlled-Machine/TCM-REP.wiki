@@ -5,9 +5,13 @@
 3. Power on HC05 in Command Mode by pressing the button on HC05 while switching on the Arduino.
 4. Open TeraTerm and select COM port on which Arduino is Connected via USB.
 5. Go to SetUp->Terminal and set:
+
 	Local Echo 	: On
+
 	Receive		: CR+LF
+
 	Transmit	: CR+LF
+
 6. Enter the commands given[3], you may have to try multiple times until OK is returned for each command except AT+INQM.
    (After executing AT+INQM close terminal and go to step 3, if any other commands are left to execute, otherwise proceed.)
 7. Remove the existing connections.
