@@ -11,11 +11,19 @@
 References:
 
 [1] [Arduino-Laptop-Via-BT-LED](https://github.com/Thought-Controlled-Machine/TCM-REP/blob/master/AMK_Arduino-Laptop-Via-BT-LED.ino)
+
 [2] Connections:
+
 	HC05 (RX) 	- ARDUINO (11)
+
 	HC05 (TX) 	- ARDUINO (10)
+
 	HC05 (VCC)	- ARDUINO (5V)
+
 	HC05 (GND)	- ARDUINO (GND)
+
 	ARDUINO (13)	- LED (+ve)
+
 	LED (-ve)	- RESISTOR (75 ohms)
+
 	RESISTOR 	- ARDUINO (GND)
