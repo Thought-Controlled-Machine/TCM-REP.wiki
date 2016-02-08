@@ -1,4 +1,4 @@
-# Steps to connect Arduino to Laptop using HC05 and controlling a LED:
+###  Steps to connect Arduino to Laptop using HC05 and controlling a LED:
 
 1. Upload Code[1].	
 2. Connect as shown below[2].
