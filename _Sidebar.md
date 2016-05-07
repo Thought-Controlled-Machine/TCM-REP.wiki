@@ -10,6 +10,6 @@
 
 #MindWire
 
-[Step 1: Installing Required Libraries](https://github.com/Thought-Controlled-Machine/TCM-REP/wiki/Raspberry-Pi-Libraries)
+[Step 1: Installing Required Libraries](https://github.com/Thought-Controlled-Machine/TCM-REP/wiki/Raspberry-Pi--Libraries)
 
 [Step 2: Code Upload]()
