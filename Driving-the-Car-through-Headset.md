@@ -8,7 +8,7 @@
 
 References:
 
-[1] <https://github.com/Thought-Controlled-Machine/TCM-REP/blob/master/AMK_Headset-Car-Drive.ino>
+[1] [Headset-Car-Drive](https://github.com/Thought-Controlled-Machine/TCM-REP/blob/master/AMK_Headset-Car-Drive.ino)
 
 [2] Connections 
 
