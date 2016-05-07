@@ -1,5 +1,7 @@
 #Steps to Control Car through Arduino
 
+Step 0: Install Arduino IDE (from Arduino Site) on your Laptop and connect the Arduino Board to Laptop using USB.
+
 Step 1: Identify the trigger points on the RC Chip of Car. The wiring connections are determined by using a multimeter and identifying the forward, reverse, left and right pins on the RX chip of RC car.
 
 Step 2: Make the following connections[1].
