@@ -22,7 +22,7 @@
 
 References:
 
-[1] [Arduino-HC05-Config-Using-AT](https://github.com/Thought-Controlled-Machine/TCM-REP/blob/master/AMK_Arduino-HC05-Config-Using-AT.ino)
+[1] [Arduino-HC05-Config-Using-AT](https://github.com/Thought-Controlled-Machine/TCM-REP/blob/master/Arduino-HC05-Config-Using-AT.ino)
 
 [2] Connections:
 
@@ -56,7 +56,7 @@ References:
 
 	AT+BIND=2068,9D,A85004					|	Binds to Unique-Id of Headset
 
-[4] [Headset-Arduino-Data-Transfer-LEDArray](https://github.com/Thought-Controlled-Machine/TCM-REP/blob/master/AMK_Headset-Arduino-Data-Transfer-LEDArray.ino)	
+[4] [Headset-Arduino-Data-Transfer-LEDArray](https://github.com/Thought-Controlled-Machine/TCM-REP/blob/master/Headset-Arduino-Data-Transfer-LEDArray.ino)	
 
 [5] [http://developer.neurosky.com/docs/doku.php?id=mindwave_mobile_and_arduino](http://developer.neurosky.com/docs/doku.php?id=mindwave_mobile_and_arduino)
 
