@@ -15,8 +15,11 @@ References:
 The connections mostly remain the same as the previous step. We split the same LED array into two parts (Green LED1 - Yellow LED2 is the attention level indicator and rest 5 are status LEDs). Apart from the previous connection, add these connections:
     
     LED1 (+) - ARDUINO (12)        //Poor Signal Indicator
+
     LED2 (+) - ARDUINO (13)        //Eye Blink Indicator
+
     LED1 (-) - ARDUINO (GND)
+
     LED2 (-) - ARDUINO (GND)
 
 
