@@ -10,7 +10,7 @@
 
 References:
 
-[1] [Arduino-Laptop-Via-BT-LED](https://github.com/Thought-Controlled-Machine/TCM-REP/blob/master/AMK_Arduino-Laptop-Via-BT-LED.ino)
+[1] [Arduino-Laptop-Via-BT-LED](https://github.com/Thought-Controlled-Machine/TCM-REP/blob/master/Arduino-Laptop-Via-BT-LED.ino)
 
 [2] Connections:
 
