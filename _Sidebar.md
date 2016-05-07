@@ -6,7 +6,7 @@
 
 [Step 2: Configuring HC-05 for Mindwave Mobile and Data Transfer](https://github.com/Thought-Controlled-Machine/TCM-REP/wiki/Configuring-HC05-for-Mindwave-Mobile-&-Data-Transfer)
 
-[Step 3: Driving the car through the Headset]()
+[Step 3: Driving the car through the Headset](https://github.com/Thought-Controlled-Machine/TCM-REP/wiki/Driving-the-Car-through-Headset)
 
 #MindWire
 
